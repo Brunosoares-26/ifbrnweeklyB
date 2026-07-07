@@ -1,0 +1,99 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* Judul */
+h1 {
+    background: #2c3e50;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 32px;
+}
+
+/* Menu */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #34495e;
+}
+
+td {
+    width: 25%;
+    text-align: center;
+}
+
+a {
+    display: block;
+    padding: 18px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    background: #3498db;
+    transform: translateY(-2px);
+}
+
+/* Isi */
+h2 {
+    text-align: center;
+    padding: 60px 20px;
+    color: #2c3e50;
+    font-size: 30px;
+}
+
+/* Paragraf */
+p {
+    text-align: center;
+    padding: 0 30px 40px;
+    color: #666;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    table,
+    tr,
+    td {
+        display: block;
+        width: 100%;
+    }
+
+    td {
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
